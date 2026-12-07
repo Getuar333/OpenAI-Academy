@@ -2,6 +2,15 @@
 
 This repository documents my learning journey through OpenAI Academy and its educational programs.
 
+## Certification
+
+## Apply AI at Work:
+- [View Completion Certificate](https://oaiacademy.credential.net/8f9dc7c7-8c35-4891-8116-a3b43d1f6006#acc.NXtRkPh3)
+
+## Build with AI – Codex:
+- [View Completion Certificate](https://oaiacademy.credential.net/b622ac83-b49a-409c-9347-10c201a240b9#acc.VjDRdKFJ)
+
+
 It brings together two separate learning experiences:
 
 ## Courses
@@ -23,14 +32,6 @@ Exploring AI-assisted software development, structured workflows, coding practic
 This repository presents my personal learning journey through independently written notes, summaries, and educational takeaways.
 
 Original course laboratories, restricted course materials, and content without established public distribution permission are not included.
-
-## Certification
-
-## Apply AI at Work:
-- [View Completion Certificate](https://oaiacademy.credential.net/8f9dc7c7-8c35-4891-8116-a3b43d1f6006#acc.NXtRkPh3)
-
-## Build with AI – Codex:
-- [View Completion Certificate](https://oaiacademy.credential.net/b622ac83-b49a-409c-9347-10c201a240b9#acc.VjDRdKFJ)
 
 ---
 
