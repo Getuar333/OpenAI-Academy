@@ -27,11 +27,10 @@ Original course laboratories, restricted course materials, and content without e
 ## Certification
 
 ## Apply AI at Work:
-- [Apply AI at Work — Completion Certificate](https://oaiacademy.credential.net/8f9dc7c7-8c35-4891-8116-a3b43d1f6006#acc.NXtRkPh3)
+- [View Completion Certificate](https://oaiacademy.credential.net/8f9dc7c7-8c35-4891-8116-a3b43d1f6006#acc.NXtRkPh3)
 
 ## Build with AI – Codex:
 - [View Completion Certificate](https://oaiacademy.credential.net/b622ac83-b49a-409c-9347-10c201a240b9#acc.VjDRdKFJ)
-
 
 ---
 
