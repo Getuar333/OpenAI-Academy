@@ -24,6 +24,16 @@ This repository presents my personal learning journey through independently writ
 
 Original course laboratories, restricted course materials, and content without established public distribution permission are not included.
 
+## Certification
+
+### Apply AI at Work
+
+Exploring practical applications of AI in professional workflows, productivity, research, and everyday work.
+
+- [Explore Course Portfolio](./Apply%20AI%20at%20Work/)
+- [View Completion Certificate](https://oaiacademy.credential.net/b622ac83-b49a-409c-9347-10c201a240b9#acc.VjDRdKFJ)
+
+
 ---
 
 **Learning with AI. Building with purpose. Creating impact.**
